@@ -1,0 +1,39 @@
+/* Write your code here. */
+.liCon {
+  width: 32%;
+  list-style-type: none;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+@media screen and (min-width: 992px) {
+  .liCon {
+    width: 24%;
+  }
+}
+
+.but {
+  background-color: #ffffff33;
+  cursor: pointer;
+  outline: none;
+  width: 100%;
+  height: 100px;
+  border: 3px solid #ffffff30;
+  border-radius: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .but {
+    height: 200px;
+  }
+}
+
+.image {
+  width: 50px;
+}
+
+@media screen and (min-width: 768px) {
+  .image {
+    width: 100px;
+  }
+}
